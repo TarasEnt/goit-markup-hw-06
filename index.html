@@ -20,17 +20,71 @@
     <nav class="header-nav">
         <a class="logo header-logo" href="./index.html">Web<span class="logo-part">Studio</span></a>
         <ul class="nav-list">
-            <li class="nav-iten"><a class="nav-link-studio" href="./index.html">Studio</a></li>
-            <li class="nav-iten"><a class="nav-link" href="">Portfolio</a></li>
-            <li class="nav-iten"><a class="nav-link" href="">Contacts</a></li>
+            <li class="nav-item"><a class="nav-link-studio" href="./index.html">Studio</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Contacts</a></li>
         </ul>
     </nav>
     <address class="contacts">
         <ul class="contacts-list">
-            <li class="contacts-iten"><a class="contacts-link" href="mailto:info@devstudio.com">info@devstudio.com</a></li>
-            <li class="contacts-iten"><a class="contacts-link" href="tel:+110001111111">+11 (000) 111-11-11</a></li>
+            <li class="contacts-item"><a class="contacts-link" href="mailto:info@devstudio.com">info@devstudio.com</a></li>
+            <li class="contacts-item"><a class="contacts-link" href="tel:+110001111111">+11 (000) 111-11-11</a></li>
         </ul>
     </address>
+    <button class="burger-btn" type="button">
+        <svg class="burger-icon" width="24" height="24">
+        <use href="./images/icons.svg#icon-heroicons-solid_menu"></use>
+        </svg>
+    </button>
+    </div>
+            <!--  mobail-menu  -->
+    <div class="mobail-menu">
+    <div class="container mobail-menu-container">
+        <button class="mobail-menu-close">
+            <svg class="modal-close-icon" width="8" height="8">
+                <use href="./images/icons.svg#icon-close"></use>
+            </svg>
+        </button>
+        <nav class="header-nav-mobail-menu">
+            <ul class="nav-list-mobail-menu">
+            <li class="nav-item"><a class="nav-link-studio nav-link-mobail-menu" href="./index.html">Studio</a></li>
+            <li class="nav-item"><a class="nav-link-mobail-menu" href="">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link-mobail-menu" href="">Contacts</a></li>
+        </ul></nav>
+        <address class="contacts-mobail-menu">
+             <ul class="contacts-list-mobail-menu">
+            <li class="contacts-item"><a class="contacts-link-mobail-menu" href="mailto:info@devstudio.com">info@devstudio.com</a></li>
+            <li class="contacts-item"><a class="contacts-link-mobail-menu" href="tel:+110001111111">+11 (000) 111-11-11</a></li>
+        </ul>
+    </address>
+        <div class="mobail-menu-meregi"><ul class="team-meregi-list">
+            <li class="team-meregi-item">
+                <a class="team-meregi-link" href="">
+                    <svg class="team-meregi-svg" width="16" height="16">
+                        <use href="./images/icons.svg#icon-instagram"></use>
+                    </svg></a>
+            </li>
+            <li class="team-meregi-item">
+                <a class="team-meregi-link" href="">
+                    <svg class="team-meregi-svg" width="16" height="16">
+                        <use href="./images/icons.svg#icon-twitter"></use>
+                    </svg></a>
+            </li>
+            <li class="team-meregi-item">
+                <a class="team-meregi-link" href="">
+                    <svg class="team-meregi-svg" width="16" height="16">
+                        <use href="./images/icons.svg#icon-facebook"></use>
+                    </svg></a>
+            </li>
+            <li class="team-meregi-item">
+                <a class="team-meregi-link" href="">
+                    <svg class="team-meregi-svg" width="16" height="16">
+                        <use href="./images/icons.svg#icon-linkedin"></use>
+                    </svg></a>
+            </li>
+        </ul>
+    </div>
+        </div>
     </div>
 </header>
 
@@ -49,7 +103,7 @@ for Your Business</h1>
         <div class="container">
     <h2 class="info-heading">Features</h2>
 <ul class="info-list">
-<li class="info-iten">
+<li class="info-item">
     <div class="info-antenna">
     <svg width="64" height="64">
         <use href="./images/icons.svg#icon-antenna"></use>
@@ -58,7 +112,7 @@ for Your Business</h1>
 <p class="info-text">Our goal is to identify the business
 problem to walk away with the perfect and creative solution. </p>
 </li>
-<li class="info-iten">
+<li class="info-item">
     <div class="info-antenna">
         <svg width="64" height="64">
         <use href="./images/icons.svg#icon-clock"></use>
@@ -66,7 +120,7 @@ problem to walk away with the perfect and creative solution. </p>
 <h3 class="info-under">Punctuality</h3>
 <p class="info-text">Bring the key message to the brand's audience for the best price within the shortest possible time.</p>
 </li>
-<li class="info-iten">
+<li class="info-item">
     <div class="info-antenna">
         <svg width="64" height="64">
         <use href="./images/icons.svg#icon-diagram"></use>
@@ -74,7 +128,7 @@ problem to walk away with the perfect and creative solution. </p>
 <h3 class="info-under">Diligence</h3>
 <p class="info-text">Research and confirm brands with the strongest digital growth opportunities and minimize risk.</p>
 </li>
-<li class="info-iten">
+<li class="info-item">
     <div class="info-antenna">
         <svg width="64" height="64">
         <use href="./images/icons.svg#icon-astronaut"></use>
@@ -90,28 +144,28 @@ problem to walk away with the perfect and creative solution. </p>
     <div class="container">
     <h2 class="team-heading">Our Team</h2>
     <ul class="team-list">
-        <li class="team-iten">
-            <img src="./images/MarkGuerrero.jpg" alt="Mark Guerrero" width="264">
+        <li class="team-item">
+            <img srcset="./images/Mark-Guerrero-min.jpg 1x, ./images/Mark-Guerrero@2x-min.jpg 2x" src="./images/Mark-Guerrero-min.jpg" alt="Mark Guerrero" width="264">
 <div class="team-text-container">
             <h3 class="team-under">Mark Guerrero</h3>
             <p class="team-text">Product Designer</p>
             <ul class="team-meregi-list">
-        <li class="team-meregi-iten">
+        <li class="team-meregi-item">
             <a class="team-meregi-link" href="">
             <svg class="team-meregi-svg" width="16" height="16">
             <use href="./images/icons.svg#icon-instagram"></use>
         </svg></a></li>
-        <li class="team-meregi-iten">
+        <li class="team-meregi-item">
             <a class="team-meregi-link" href="">
             <svg class="team-meregi-svg" width="16" height="16">
             <use href="./images/icons.svg#icon-twitter"></use>
         </svg></a></li>
-        <li class="team-meregi-iten">
+        <li class="team-meregi-item">
             <a class="team-meregi-link" href="">
             <svg class="team-meregi-svg" width="16" height="16">
             <use href="./images/icons.svg#icon-facebook"></use>
     </svg></a></li>
-        <li class="team-meregi-iten">
+        <li class="team-meregi-item">
             <a class="team-meregi-link" href="">
             <svg class="team-meregi-svg" width="16" height="16">
             <use href="./images/icons.svg#icon-linkedin"></use>
@@ -119,31 +173,31 @@ problem to walk away with the perfect and creative solution. </p>
         </ul>
 </div>
         </li>
-        <li class="team-iten">
-            <img src="./images/TomFord.jpg" alt="Tom Ford" width="264">
+        <li class="team-item">
+            <img srcset="./images/Tom-Ford-min.jpg 1x, ./images/Tom-Ford@2x-min.jpg 2x" src="./images/Tom-Ford-min.jpg" alt="Tom Ford" width="264">
 <div class="team-text-container">
             <h3 class="team-under">Tom Ford</h3>
             <p class="team-text">Frontend Developer</p>
             <ul class="team-meregi-list">
-                <li class="team-meregi-iten">
+                <li class="team-meregi-item">
                     <a class="team-meregi-link" href="">
                         <svg class="team-meregi-svg" width="16" height="16">
                             <use href="./images/icons.svg#icon-instagram"></use>
                         </svg></a>
                 </li>
-                <li class="team-meregi-iten">
+                <li class="team-meregi-item">
                     <a class="team-meregi-link" href="">
                         <svg class="team-meregi-svg" width="16" height="16">
                             <use href="./images/icons.svg#icon-twitter"></use>
                         </svg></a>
                 </li>
-                <li class="team-meregi-iten">
+                <li class="team-meregi-item">
                     <a class="team-meregi-link" href="">
                         <svg class="team-meregi-svg" width="16" height="16">
                             <use href="./images/icons.svg#icon-facebook"></use>
                         </svg></a>
                 </li>
-                <li class="team-meregi-iten">
+                <li class="team-meregi-item">
                     <a class="team-meregi-link" href="">
                         <svg class="team-meregi-svg" width="16" height="16">
                             <use href="./images/icons.svg#icon-linkedin"></use>
@@ -152,31 +206,31 @@ problem to walk away with the perfect and creative solution. </p>
             </ul>
 </div>
         </li>
-        <li class="team-iten">
-            <img src="./images/CamilaGarcia.jpg" alt="Camila Garcia" width="264">
+        <li class="team-item">
+            <img srcset="./images/Camila-Garcia-min.jpg 1x, ./images/Camila-Garcia@2x-min.jpg 2x" src="./images/Camila-Garcia-min.jpg" alt="Camila Garcia" width="264">
 <div class="team-text-container">
             <h3 class="team-under">Camila Garcia</h3>
             <p class="team-text">Marketing</p>
             <ul class="team-meregi-list">
-                <li class="team-meregi-iten">
+                <li class="team-meregi-item">
                     <a class="team-meregi-link" href="">
                         <svg class="team-meregi-svg" width="16" height="16">
                             <use href="./images/icons.svg#icon-instagram"></use>
                         </svg></a>
                 </li>
-                <li class="team-meregi-iten">
+                <li class="team-meregi-item">
                     <a class="team-meregi-link" href="">
                         <svg class="team-meregi-svg" width="16" height="16">
                             <use href="./images/icons.svg#icon-twitter"></use>
                         </svg></a>
                 </li>
-                <li class="team-meregi-iten">
+                <li class="team-meregi-item">
                     <a class="team-meregi-link" href="">
                         <svg class="team-meregi-svg" width="16" height="16">
                             <use href="./images/icons.svg#icon-facebook"></use>
                         </svg></a>
                 </li>
-                <li class="team-meregi-iten">
+                <li class="team-meregi-item">
                     <a class="team-meregi-link" href="">
                         <svg class="team-meregi-svg" width="16" height="16">
                             <use href="./images/icons.svg#icon-linkedin"></use>
@@ -185,31 +239,31 @@ problem to walk away with the perfect and creative solution. </p>
             </ul>
 </div>
         </li>
-        <li class="team-iten">
-            <img src="./images/DanielWilson.jpg" alt="Daniel Wilson" width="264">
+        <li class="team-item">
+            <img srcset="./images/Daniel-Wilson-min.jpg 1x, ./images/Daniel-Wilson@2x-min.jpg 2x" src="./images/Daniel-Wilson-min.jpg" alt="Daniel Wilson" width="264">
 <div class="team-text-container">
             <h3 class="team-under">Daniel Wilson</h3>
             <p class="team-text">UI Designer</p>
         <ul class="team-meregi-list">
-            <li class="team-meregi-iten">
+            <li class="team-meregi-item">
                 <a class="team-meregi-link" href="">
                     <svg class="team-meregi-svg" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram"></use>
                     </svg></a>
             </li>
-            <li class="team-meregi-iten">
+            <li class="team-meregi-item">
                 <a class="team-meregi-link" href="">
                     <svg class="team-meregi-svg" width="16" height="16">
                         <use href="./images/icons.svg#icon-twitter"></use>
                     </svg></a>
             </li>
-            <li class="team-meregi-iten">
+            <li class="team-meregi-item">
                 <a class="team-meregi-link" href="">
                     <svg class="team-meregi-svg" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook"></use>
                     </svg></a>
             </li>
-            <li class="team-meregi-iten">
+            <li class="team-meregi-item">
                 <a class="team-meregi-link" href="">
                     <svg class="team-meregi-svg" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin"></use>
@@ -228,7 +282,7 @@ problem to walk away with the perfect and creative solution. </p>
     <ul class="portfolio-list">
         <li class="portfolio-item">
             <div class="portfolio-image">
-            <img src="./images/BankingApp.jpg" alt="BankingApp" width="360">
+            <img srcset="./images/BankingApp-1x.jpg 1x, ./images/BankingApp-@2x.jpg 2x" src="./images/BankingApp-1x.jpg" alt="BankingApp" width="360">
             <p class="portfolio-image-text">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App ·
             Cloud Storage App</p>
             </div>
@@ -239,7 +293,7 @@ problem to walk away with the perfect and creative solution. </p>
         </li>
         <li class="portfolio-item">
             <div class="portfolio-image">
-            <img src="./images/CashlessPayment.jpg" alt="CashlessPayment" width="360">
+            <img srcset="./images/CashlessPayment-1x.jpg 1x, ./images/CashlessPayment-@2x.jpg 2x" src="./images/CashlessPayment-1x.jpg" alt="CashlessPayment" width="360">
             <p class="portfolio-image-text">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker
                 App · Exotic Fruit Ecommerce App ·
                 Cloud Storage App</p>
@@ -251,7 +305,7 @@ problem to walk away with the perfect and creative solution. </p>
         </li>
         <li class="portfolio-item">
             <div class="portfolio-image">
-            <img src="./images/MeditationApp.jpg" alt="MeditationApp" width="360">
+            <img srcset="./images/Meditation-App1x.jpg 1x, ./images/MeditationApp-@2x.jpg 2x" src="./images/Meditation-App1x.jpg" alt="MeditationApp" width="360">
             <p class="portfolio-image-text">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker
                 App · Exotic Fruit Ecommerce App ·
                 Cloud Storage App</p>
@@ -263,7 +317,7 @@ problem to walk away with the perfect and creative solution. </p>
         </li>
         <li class="portfolio-item">
             <div class="portfolio-image">
-            <img src="./images/TaxiService.jpg" alt="TaxiService" width="360">
+            <img srcset="./images/TaxiService-1x.jpg 1x, ./images/TaxiService-@2x.jpg 2x" src="./images/TaxiService-1x.jpg" alt="TaxiService" width="360">
             <p class="portfolio-image-text">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker
                 App · Exotic Fruit Ecommerce App ·
                 Cloud Storage App</p>
@@ -275,7 +329,7 @@ problem to walk away with the perfect and creative solution. </p>
         </li>
         <li class="portfolio-item">
             <div class="portfolio-image">
-            <img src="./images/ScreenIllustrations.jpg" alt="ScreenIllustrations" width="360">
+            <img srcset="./images/ScreenIllustration-1x.jpg 1x, ./images/ScreenIllustration-@2x.jpg 2x" src="./images/ScreenIllustration-1x.jpg" alt="ScreenIllustrations" width="360">
             <p class="portfolio-image-text">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker
                 App · Exotic Fruit Ecommerce App ·
                 Cloud Storage App</p>
@@ -287,7 +341,7 @@ problem to walk away with the perfect and creative solution. </p>
         </li>
         <li class="portfolio-item">
             <div class="portfolio-image">
-            <img src="./images/OnlineCourses.jpg" alt="OnlineCourses" width="360">
+            <img srcset="./images/OnlineCourses-1x.jpg 1x, ./images/OnlineCourses-@2x.jpg 2x" src="./images/OnlineCourses-1x.jpg" alt="OnlineCourses" width="360">
             <p class="portfolio-image-text">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker
                 App · Exotic Fruit Ecommerce App ·
                 Cloud Storage App</p>
