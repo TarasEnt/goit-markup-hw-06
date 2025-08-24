@@ -478,7 +478,7 @@ font-weight: 500;
 
 @media screen and (min-width: 768px) {
     .info-list {
-gap: 24px;
+        column-gap: 24px;
         flex-wrap: wrap;
     
     }
@@ -576,7 +576,7 @@ text-align: center;
     display: flex;
     justify-content: center;
     margin-top: 8px;
-    width: 232px;
+  
 }
 .team-meregi-item {
     width: 40px;
@@ -626,12 +626,12 @@ text-align: center;
     
 .team-list {
         display: flex;
-        gap: 24px;
+    column-gap: 24px;
         flex-wrap: wrap;
     }
         .team-item {
 
-        width: calc((100% - 24px) / 2);
+        width: calc((100% - 64px) / 2);
         
         }
                 .team-text-container {
@@ -727,11 +727,10 @@ font-weight: 400;
 .portfolio-list {
         display: flex;
         column-gap: 24px;
-        row-gap: 48px;
         flex-wrap: wrap;
     }
         .portfolio-item {
-            width: calc((100% - 48px) / 2);
+            width: calc((100% - 72px) / 2);
         }
          }
     
@@ -776,6 +775,7 @@ font-weight: 400;
 .footer-media-text{
 margin: 72px auto;
 max-width: 208px;
+justify-content: center;
 }
 .footer-media {
     font-weight: 500;
@@ -789,9 +789,10 @@ max-width: 208px;
 .footer-meregi-list {
     display: flex;
     gap: 16px;
+    
 }
 
-.footer-meregi-item {
+.team-meregi-link {
     width: 40px;
     height: 40px;
 }
@@ -800,7 +801,7 @@ max-width: 208px;
     background-color: #31d0aa;
 }
 .footer-subscribe {
-  
+  max-width: 100%;
 }
 .footer-subscribe-form {
     margin-top: 16px;
@@ -810,7 +811,7 @@ max-width: 208px;
     border-radius: 4px;
     border: 1px solid #fff;
     box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
-    width: 264px;
+    width: 288px;
     height: 40px;
     font-size: 12px;
     line-height: 2;
@@ -838,7 +839,9 @@ max-width: 208px;
             flex-wrap: wrap;
             padding-left: 108px;
         }
-              
+     .footer-subscribe-input {
+    width: 264px;
+    }
     .footer-text {
    max-width: 264px;
         }
@@ -863,30 +866,44 @@ display: flex;
   .footer-media{
     text-align: start;
   }
+  
 }
  /*page-footer min-width: 1158px*/
 @media screen and (min-width: 1158px){
+    .footer-container {
+            display: flex;
+            align-items: baseline;
+            flex-wrap: nowrap;
+            padding-left: 0;
+        }
     .page-footer {
             padding: 100px 0;
     }
         .footer-logo-text {
             margin-right: 120px
         }
- .footer-media {
-                
-                    margin-bottom: 0;
+                .footer-meregi-list {
+                    display: flex;
+                    gap: 16px;
+                }
+ .footer-media {      
                     text-align:start;
                 }
-.footer-subscribe {
-    margin-left: 80px;
+
+.footer-media-text{
+    margin-right: 80px;
 }
+                                .footer-meregi-list {
+                                    display: flex;
+                                    gap: 16px;}
+
 .footer-subscribe-form {
     display: flex;
     margin-top: 16px;
     gap: 24px;
 }
 .footer-subscribe-button {
-    margin-top: 0px;
+   
 }
 .footer-subscribe-frame {
     margin-left: 16px;
